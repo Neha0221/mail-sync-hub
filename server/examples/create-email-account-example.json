@@ -1,0 +1,12 @@
+{
+  "name": "My Gmail Account",
+  "email": "your-actual-email@gmail.com",
+  "imapHost": "imap.gmail.com",
+  "imapPort": 993,
+  "useTls": true,
+  "useSsl": false,
+  "username": "your-actual-email@gmail.com",
+  "password": "your-16-character-app-password",
+  "authMethod": "PLAIN",
+  "isActive": true
+}
